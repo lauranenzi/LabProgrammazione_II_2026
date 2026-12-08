@@ -73,7 +73,7 @@ Sessione Estiva:
 - 14/07/2026 in aula 4_INF_01 edificio D (50 posti) + aula 4_INF_02 edificio D (16 posti)  ore 14:00
 - 18/09/2026 in aula 3A edificio H2bis ore 14:00
 - 14/01/2027 in aula 3A edificio H2bis ore 14:00
-- 10/02/2027 in aula 3A edificio H2bis ore 14:00
+- 11/02/2027 in aula 3A edificio H2bis ore 14:00
            
 
 
